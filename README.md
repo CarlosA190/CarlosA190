@@ -13,7 +13,7 @@
 <!--h2 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h2 style="display: inline-block">Me Mama la programación y los retos que pone</h2></summary>
+    <summary><h2 style="display: inline-block">Me encanta la programación y los retos que conlleva</h2></summary>
   </ul>
 </div>
 
@@ -21,11 +21,11 @@
 <!--Intro start-->
 - 🔭 Actualmente estoy trabajando en una SaaS multi-funciones
   
-- ☁️ Me interesa la inteligencía artificial, por eso estoy aprendiendo a integrar **ChatGPT**
+- ☁️ Me interesa la inteligencía artificial.
 
-- 💬 Preguntame sobre **Cloud Hosting, Php, Laravel**
+- 💬 Preguntame sobre **Cloud Hosting, Php, Vue y otros temas más, si no me los sé, los aprendo rápido**
 
-- 📫 Puedes enviarme un correo (si no respondo por uno, respondo por el otro) **calexander@grupofranquiciados.com | croldanr5@gmail.com**
+- 📫 Puedes enviarme un correo (si no respondo por uno, respondo por el otro) **calexander@grupofranquiciados.com | croldanr5@gmail.com* (Respondo más rápido en este)*
 
 - 🏠 Seamos amigos en Discord  –  [CarlosA190](https://discordapp.com/users/538167804717826051) mi usuario!
 <!--Intro end-->
@@ -110,5 +110,4 @@
 
 ----------------------------------------------------------------------
 
-Last Edited on: 07/06/2025
-PD: Casi no uso Github jeje
+Last Edited on: 14/03/2026
