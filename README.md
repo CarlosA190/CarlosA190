@@ -25,7 +25,7 @@
 
 - 💬 Preguntame sobre **Cloud Hosting, Php, Vue y otros temas más, si no me los sé, los aprendo rápido**
 
-- 📫 Puedes enviarme un correo (si no respondo por uno, respondo por el otro) **calexander@grupofranquiciados.com | croldanr5@gmail.com* (Respondo más rápido en este)*
+- 📫 Puedes enviarme un correo  croldanr5@gmail.com
 
 - 🏠 Seamos amigos en Discord  –  [CarlosA190](https://discordapp.com/users/538167804717826051) mi usuario!
 <!--Intro end-->
