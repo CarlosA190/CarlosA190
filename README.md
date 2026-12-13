@@ -1,113 +1,93 @@
+<!-- Banner superior -->
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" />
 
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hola, Soy Carlos</h1></summary>
-  </ul>
-</div>
-
-
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Me encanta la programación y los retos que conlleva</h2></summary>
-  </ul>
-</div>
-
-
-<!--Intro start-->
-- 🔭 Actualmente estoy trabajando en una SaaS multi-funciones
-  
-- ☁️ Me interesa la inteligencía artificial.
-
-- 💬 Preguntame sobre **Cloud Hosting, Php, Vue y otros temas más, si no me los sé, los aprendo rápido**
-
-- 📫 Puedes enviarme un correo  croldanr5@gmail.com
-
-- 🏠 Seamos amigos en Discord  –  [CarlosA190](https://discordapp.com/users/538167804717826051) mi usuario!
-<!--Intro end-->
-
-
-
-<!--- stats & Trophy (start) -->
-<p align="center">
-  <!--- stats (start) -->
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=CarlosA190&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=CarlosA190&theme=dark&hide_border=false" /> 
-</td>
-
-<td width="50%" align="center">
-
-  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=carlosa190&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
-  
-  </td>
-</tr>
-</table>
-<!--- stats (end) -->
-
-<!--- trophy (start) -->
-<div align=center>
-  <a href="https://github.com/ryo-ma/github-profile-trophy" title="Go to Source">
-      <img align="center" width=84% src="https://github-profile-trophy.vercel.app/?username=CarlosA190&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="TROPHY" />
-    </a>
-</div>
-<!--- trophy (start) -->
-
-
-</p>        
-<!--- stats (end) -->
-
-
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Tecnologías que he aprendido y uso</h2></summary>
-  </ul>
-</div>
-<!--tech stack icons-->
-<p align="center">
-  <a>
-    <img src="https://skillicons.dev/icons?i=git,aws,css,discord,docker,postgres,firebase,redis,github,html,java,js,linux,materialui,nginx,mongodb,mysql,nextjs,nodejs,postman,py,react,vscode,heroku,ubuntu,googlecloud,azure,vue,php,laravel,flutter,androidstudio,arduino,bootstrap,cpp,debian,discordjs,bots,pnpm,raspberrypi&perline=14" />
-  </a>
-</p>
-
-
-<!-- Connect with me -->
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Contácta conmigo por aquí 🤝</h2></summary>
-  </ul>
-</div>
-
-<!--icons and links-->
-<p align="center">
-<a href="https://twitter.com/CRoldan21" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
-<a href="https://www.instagram.com/CarlosA190/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" height="50" width="50" /></a>
-<a href="https://discordapp.com/users/538167804717826051" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
-  
-</p>
-
-
-<!--profile visit count-->
 <div align="center">
-  
-[![](https://visitcount.itsvg.in/api?id=1010nishant&icon=3&color=6)](https://visitcount.itsvg.in)
-  
+  <h1>Hola, soy Carlos 👋</h1>
+  <h3>Desarrollador Full-Stack & Creador SaaS | Apasionado por la programación y los retos técnicos</h3>
 </div>
 
+---
 
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### 🚀 Sobre mí y lo que construyo
 
-----------------------------------------------------------------------
+- 🔭 **Creador y desarrollador en [Nixorak.com](https://nixorak.com)** — SaaS de Gestión Empresarial *(gran parte de mi actividad reciente ocurre en repositorios privados de este proyecto)*.
+- ☁️ **Intereses:** Inteligencia Artificial, arquitectura Cloud y desarrollo de productos escalables.
+- 💬 **Pregúntame sobre:** **Cloud Hosting, PHP, Laravel, Vue.js, Node.js** y arquitectura web. Si algo no lo sé, lo aprendo rápido.
+- 📫 **Correo:** [croldanr5@gmail.com](mailto:croldanr5@gmail.com)
+- 🎮 **Discord:** [CarlosA190](https://discordapp.com/users/538167804717826051)
 
-Last Edited on: 14/03/2026
+---
+
+### 📊 Estadísticas de GitHub
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="52%">
+        <img src="https://github-readme-stats.vercel.app/api?username=CarlosA190&theme=dark&show_icons=true&count_private=true&hide_border=true" alt="Estadísticas de CarlosA190" />
+        <br />
+        <img src="https://streak-stats.demolab.com/?user=CarlosA190&theme=dark&hide_border=true" alt="Racha de contribuciones" />
+      </td>
+      <td align="center" width="48%">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosA190&theme=dark&layout=compact&hide_border=true&langs_count=8" alt="Lenguajes más usados" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+<div align="center">
+
+**Frontend**
+<br />
+<img src="https://skillicons.dev/icons?i=html,css,js,vue,react,nextjs,bootstrap,materialui,flutter" alt="Frontend Stack" />
+
+<br /><br />
+
+**Backend & Bases de Datos**
+<br />
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,py,java,cpp,postgres,mysql,mongodb,redis,firebase" alt="Backend & DB Stack" />
+
+<br /><br />
+
+**Cloud, DevOps & Sistemas**
+<br />
+<img src="https://skillicons.dev/icons?i=aws,googlecloud,azure,docker,nginx,linux,ubuntu,debian,heroku,git,github" alt="Cloud & DevOps Stack" />
+
+<br /><br />
+
+**Herramientas & Hardware**
+<br />
+<img src="https://skillicons.dev/icons?i=vscode,postman,androidstudio,pnpm,discord,discordjs,arduino,raspberrypi" alt="Tools & Hardware" />
+
+</div>
+
+---
+
+### 🤝 Conecta conmigo
+
+<div align="center">
+  <a href="https://twitter.com/CRoldan21" target="_blank">
+    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+  </a>
+  <a href="https://www.instagram.com/CarlosA190/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://discordapp.com/users/538167804717826051" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="mailto:croldanr5@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://visitcount.itsvg.in/api?id=CarlosA190&icon=3&color=6" alt="Contador de visitas" />
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" />
