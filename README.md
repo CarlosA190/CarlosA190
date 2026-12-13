@@ -87,7 +87,7 @@
 <br />
 
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=CarlosA190&icon=3&color=6" alt="Contador de visitas" />
+  <img src="https://komarev.com/ghpvc/?username=CarlosA190&label=VISITAS&color=00c2a8&style=for-the-badge" alt="Contador de visitas" />
 </div>
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" />
